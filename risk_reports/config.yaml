@@ -1,0 +1,7 @@
+vega_paths:
+  eqd: "data/eqd_vega.csv"
+  rates: "data/rates_vega.csv"
+  fx: "data/fx_vega.csv"
+  credit: "data/credit_vega.csv"
+  commodities: "data/commodities_vega.csv"
+  liquid_index: "data/liquid_index_vega.csv"
